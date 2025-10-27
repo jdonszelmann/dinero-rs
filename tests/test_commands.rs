@@ -336,7 +336,7 @@ fn no_config_file() {
 }
 
 #[test]
-#[should_panic()]
+#[should_panic]
 /// Check that pedantic works
 fn pedantic() {
     let args_1 = &["bal", "-f", "tests/example_files/demo.ledger", "--pedantic"];
